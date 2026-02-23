@@ -1,0 +1,11 @@
+{
+  "brand": "Adoreh The Cocoa House",
+  "socials": [
+    { "name": "Instagram", "href": "https://www.instagram.com/adorehcocoahouse/" }
+  ],
+  "links": [
+    { "name": "Privacy Policy", "href": "#" },
+    { "name": "Terms of Service", "href": "#" }
+  ],
+  "copyright": "© 2026 Adoreh The Cocoa House. All rights reserved."
+}

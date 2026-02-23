@@ -1,0 +1,156 @@
+.about-section {
+  padding: 6rem 5%;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.about-content {
+  display: flex;
+  gap: 5rem;
+  align-items: flex-start;
+}
+
+.about-left {
+  flex: 1;
+  position: relative;
+}
+
+.about-image-stack {
+  position: relative;
+  height: 600px;
+  width: 100%;
+}
+
+.about-img-main {
+  width: 80%;
+  height: 80%;
+  background-color: var(--color-accent); /* Placeholder */
+  border-radius: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background-image: url('/images/about-main.jpg');
+  background-size: cover;
+}
+
+.about-img-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.about-img-sub {
+  width: 50%;
+  height: 40%;
+  background-color: var(--color-primary); /* Placeholder */
+  border-radius: 12px;
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-btn {
+  margin-top: 2rem;
+  display: inline-block;
+}
+
+.about-subtitle {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+  max-width: 250px;
+}
+
+.about-right {
+  flex: 1.2;
+  padding-top: 2rem;
+}
+
+.about-title {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  letter-spacing: -1px;
+}
+
+.about-description {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 4rem;
+  max-width: 500px;
+}
+
+.about-promo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #faf6f0;
+  padding: 2rem;
+  border-radius: 20px;
+  max-width: 300px;
+  margin-left: auto;
+}
+
+.promo-img-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #ffd84d;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.promo-img-circle::after {
+  content: '🧁'; /* Emoji placeholder for graphic */
+  font-size: 2rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.about-promo h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.promo-cta {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-text);
+  padding-bottom: 2px;
+}
+
+@media (max-width: 1024px) {
+  .about-content {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .about-image-stack {
+    height: 400px;
+  }
+  
+  .about-title {
+    font-size: 3.5rem;
+  }
+  
+  .about-promo {
+    margin-left: 0;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2.8rem;
+  }
+}

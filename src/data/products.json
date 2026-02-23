@@ -1,0 +1,50 @@
+{
+  "sectionTitle": "COCA BOARD",
+  "products": [
+    {
+      "id": 1,
+      "name": "Hot Chocolate",
+      "description": "Rich velvet texture brew",
+      "price": "₹145",
+      "image": "https://ui-avatars.com/api/?name=Hot+Chocolate&background=2D1A13&color=E8C39E&size=400"
+    },
+    {
+      "id": 2,
+      "name": "Choco Lava",
+      "description": "Dark, sensory cocoa appeal",
+      "price": "₹125",
+      "image": "https://ui-avatars.com/api/?name=Choco+Lava&background=2D1A13&color=E8C39E&size=400"
+    },
+    {
+      "id": 3,
+      "name": "Brownie",
+      "description": "Fudgy perfection",
+      "price": "₹150",
+      "image": "/images/brownie.png"
+    },
+    {
+      "id": 4,
+      "name": "Waffle",
+      "description": "Crisp outside, soft inside with syrup",
+      "price": "₹165",
+      "image": "https://ui-avatars.com/api/?name=Waffle&background=2D1A13&color=E8C39E&size=400"
+    },
+    {
+      "id": 5,
+      "name": "Ice Tea",
+      "description": "Refreshing and cool",
+      "price": "₹110",
+      "image": "https://ui-avatars.com/api/?name=Ice+Tea&background=2D1A13&color=E8C39E&size=400"
+    }
+  ],
+  "banner": {
+    "title": "SOFT ON THE INSIDE, WOW ON THE OUTSIDE",
+    "image": "https://ui-avatars.com/api/?name=Nano+Banana&background=D65A31&color=fff&size=400",
+    "badge": "Hot & Fresh"
+  },
+  "promo": {
+    "title": "SOFT, SWEET, AND GONE IN SECONDS",
+    "image": "/images/brownie.png",
+    "cta": "Grab Yours"
+  }
+}

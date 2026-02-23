@@ -1,0 +1,15 @@
+{
+  "title": "PATIENCE IN EVERY STEP, CRAFT EVERY CUP",
+  "subtitle": "Slow craft honest flavor heart in every sip",
+  "description": "Rich, creamy, and distinctively bold cocoa crafted with buttery notes and rustic charm.",
+  "images": [
+    "/images/about-1.jpg",
+    "/images/about-2.jpg"
+  ],
+  "btnText": "Our Story",
+  "promo": {
+    "title": "SWEETNESS WORTH HOLDING ON TO",
+    "image": "/images/about-promo.jpg",
+    "cta": "Get Yours Now"
+  }
+}

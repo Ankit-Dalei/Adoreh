@@ -1,0 +1,11 @@
+{
+  "badge": "The gold standard in Coca Drinks",
+  "title": "CRAFTED TO DELIGHT SERVED WITH LOVE",
+  "description": "From farm to cup, handcrafted cocoa drinks and treats made with passion and premium ingredients.",
+  "primaryBtn": "Grab a Cup",
+  "secondaryBtn": "Our Story",
+  "featuredProduct": {
+    "name": "Mocha Bliss",
+    "href": "#"
+  }
+}

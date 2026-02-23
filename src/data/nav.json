@@ -1,0 +1,12 @@
+{
+  "logo": "Adoreh",
+  "links": [
+    { "name": "Home", "href": "/" },
+    { "name": "Cocoa", "href": "/cocoa" },
+    { "name": "Brew", "href": "/brew" },
+    { "name": "Treats", "href": "/treats" },
+    { "name": "Gifts", "href": "/gifts" },
+    { "name": "Gallery", "href": "/gallery" }
+  ],
+  "cta": "Order Now"
+}
