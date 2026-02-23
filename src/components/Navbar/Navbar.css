@@ -2,9 +2,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 2rem;
-  padding-bottom: 2rem;
+  padding: 1.5rem 5%;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  background-color: var(--color-bg);
+  z-index: 1000;
 }
 
 .nav-logo {
@@ -53,8 +56,121 @@
   width: 100%;
 }
 
-@media (max-width: 900px) {
-  .nav-links {
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mobile-only {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 18px;
+  cursor: pointer;
+  z-index: 110;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.bar {
+  height: 2.5px;
+  width: 100%;
+  background-color: var(--color-dark);
+  border-radius: 4px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hamburger.active .bar:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (max-width: 1024px) {
+  .desktop-only {
     display: none;
+  }
+
+  .mobile-only {
+    display: block;
+    margin-top: 2rem;
+  }
+
+  .mobile-only .btn {
+    font-size: 1.5rem;
+    padding: 1rem 2.5rem;
+  }
+
+  .navbar {
+    padding: 1rem 5%;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--color-bg);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: right 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 999;
+  }
+
+  .nav-links.mobile-active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 2rem;
+    margin: 1.2rem 0;
+  }
+
+  .nav-right {
+    gap: 1.2rem;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 1001;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-img {
+    height: 48px;
+  }
+  
+  .nav-right {
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo-img {
+    height: 42px;
+  }
+  
+  .nav-links a {
+    font-size: 1.5rem;
+  }
+  
+  .mobile-only .btn {
+    font-size: 1.2rem;
+    padding: 0.8rem 2rem;
   }
 }

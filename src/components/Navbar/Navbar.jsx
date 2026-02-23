@@ -1,12 +1,15 @@
-import React, { useRef, useLayoutEffect } from 'react';
+import React, { useRef, useLayoutEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import gsap from 'gsap';
 import navData from '../../data/nav.json';
+import Popup from '../Popup/Popup';
 import './Navbar.css';
 
 const Navbar = () => {
   const navRef = useRef(null);
   const location = useLocation();
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   useLayoutEffect(() => {
     // Only animate on initial load, skip on client route changes
@@ -32,26 +35,55 @@ const Navbar = () => {
     return () => ctx.revert();
   }, [location.pathname]);
 
-  return (
-    <nav className="navbar container" ref={navRef}>
-      <Link to="/" className="nav-logo">
-        <img src="/images/logo.png" alt={navData.logo} className="logo-img" />
-      </Link>
-      
-      <ul className="nav-links">
-        {navData.links.map((link, index) => (
-          <li key={index} className="nav-item">
-            <Link to={link.href}>{link.name}</Link>
-          </li>
-        ))}
-      </ul>
+  const toggleMobileMenu = () => {
+    setIsMobileMenuOpen(!isMobileMenuOpen);
+  };
 
-      <div className="nav-actions nav-item">
-        <button className="btn btn-dark">
-          {navData.cta}
-        </button>
-      </div>
-    </nav>
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
+  };
+
+  return (
+    <>
+      <nav className="navbar container" ref={navRef}>
+        <Link to="/" className="nav-logo" onClick={closeMobileMenu}>
+          <img src="/images/logo.png" alt={navData.logo} className="logo-img" />
+        </Link>
+        
+        <ul className={`nav-links ${isMobileMenuOpen ? 'mobile-active' : ''}`}>
+          {navData.links.map((link, index) => (
+            <li key={index} className="nav-item">
+              <Link to={link.href} onClick={closeMobileMenu}>{link.name}</Link>
+            </li>
+          ))}
+          <li className="nav-item mobile-only">
+             <button className="btn btn-dark" onClick={() => { setIsPopupOpen(true); closeMobileMenu(); }}>
+              {navData.cta}
+            </button>
+          </li>
+        </ul>
+
+        <div className="nav-right">
+          <div className="nav-actions nav-item desktop-only">
+            <button className="btn btn-dark" onClick={() => setIsPopupOpen(true)}>
+              {navData.cta}
+            </button>
+          </div>
+
+          <div className={`hamburger ${isMobileMenuOpen ? 'active' : ''}`} onClick={toggleMobileMenu}>
+            <span className="bar"></span>
+            <span className="bar"></span>
+            <span className="bar"></span>
+          </div>
+        </div>
+      </nav>
+
+      <Popup 
+        isOpen={isPopupOpen} 
+        onClose={() => setIsPopupOpen(false)} 
+        title="Coming Soon" 
+      />
+    </>
   );
 };
 

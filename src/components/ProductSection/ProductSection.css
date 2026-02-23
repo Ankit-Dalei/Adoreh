@@ -205,11 +205,17 @@
 }
 
 @media (max-width: 768px) {
+  .product-section {
+    padding: 3rem 5%;
+  }
+
   .product-grid {
     grid-template-columns: 1fr;
+    gap: 0;
   }
   
   .product-box {
+    padding: 2.5rem 1rem;
     border-right: none;
     border-bottom: 1px solid rgba(0,0,0,0.1);
   }
@@ -220,5 +226,25 @@
   
   .board-promo {
     grid-column: span 1;
+  }
+
+  .banner-title {
+    font-size: 1.8rem;
+  }
+
+  .promo-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-item {
+    flex-wrap: wrap;
+  }
+
+  .product-price {
+    width: 100%;
+    margin-left: 70px; /* Align with info */
+    margin-top: -0.5rem;
   }
 }
